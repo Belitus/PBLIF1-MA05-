@@ -1,0 +1,40 @@
+/* Sedikit penyesuaian tampilan di luar Bootstrap bawaan */
+body {
+  background-color: #f4f6f9;
+}
+
+.auth-card {
+  border: none;
+  border-radius: 10px;
+}
+
+/* Sidebar navigasi (desktop) */
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  position: sticky;
+  top: 0;
+  overflow-y: auto;
+}
+
+.sidebar .nav-link.active {
+  background-color: rgba(255, 255, 255, 0.2);
+  font-weight: bold;
+}
+
+.sidebar .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Area konten di sebelah sidebar */
+.main-content {
+  min-width: 0; /* supaya tabel lebar tetap bisa discroll, tidak mendorong sidebar */
+}
+
+/* Sembunyikan elemen tertentu saat halaman dicetak (mis. laporan.php) */
+@media print {
+  .no-print,
+  .d-print-none {
+    display: none !important;
+  }
+}
